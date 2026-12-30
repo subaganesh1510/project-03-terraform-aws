@@ -310,7 +310,7 @@ The EC2 instance is running, and its status checks passed.
 
 **Application URL:**
 
-`http://http://100.50.219.126/`
+`http://100.50.219.126/`
 
 Replace `YOUR_ELASTIC_IP` with the actual Elastic IP address associated with the EC2 instance.
 
