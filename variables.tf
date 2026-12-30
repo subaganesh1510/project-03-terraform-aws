@@ -38,7 +38,7 @@ variable "instance_type" {
 
 
 variable "ami_id" {
-  description = "Amazon Linux 2023 AMI ID for ap-south-1"
+  description = "Amazon Linux 2023 AMI ID for us-east-1"
   type        = string
 }
 
@@ -51,4 +51,10 @@ variable "environment" {
   description = "Deployment environment"
   type        = string
   default     = "Development"
+}
+
+
+variable "ssh_cidr" {
+  description = "Public IP CIDR allowed for SSH access"
+  type        = string
 }

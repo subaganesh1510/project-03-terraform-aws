@@ -23,6 +23,7 @@ jobs:
     env:
       TF_VAR_ami_id: ${{ vars.AMI_ID }}
       TF_VAR_key_name: ${{ vars.KEY_NAME }}
+      TF_VAR_ssh_cidr: ${{ vars.SSH_CIDR }}
 
     steps:
       - name: Checkout Repository
@@ -79,6 +80,7 @@ jobs:
     env:
       TF_VAR_ami_id: ${{ vars.AMI_ID }}
       TF_VAR_key_name: ${{ vars.KEY_NAME }}
+      TF_VAR_ssh_cidr: ${{ vars.SSH_CIDR }}
 
     steps:
       - name: Checkout Repository

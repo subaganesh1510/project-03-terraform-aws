@@ -3,9 +3,9 @@
 data "aws_caller_identity" "current" {}
 
 # Get current public IP for SSH access
-data "http" "my_ip" {
-  url = "https://checkip.amazonaws.com"
-}
+#data "http" "my_ip" {
+#  url = "https://checkip.amazonaws.com"
+#}
 
 # Networking Module
 module "networking" {
@@ -28,7 +28,7 @@ module "compute" {
   ami_id           = var.ami_id
   instance_type    = var.instance_type
   key_name         = var.key_name
-  ssh_cidr         = "${chomp(data.http.my_ip.response_body)}/32"
+  ssh_cidr         = var.ssh_cidr
 }
 
 # Create project S3 bucket
